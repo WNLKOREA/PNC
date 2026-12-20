@@ -397,7 +397,7 @@ output {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   nav {
     display: none;
     position: absolute;
@@ -530,5 +530,102 @@ output {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+#language {
+  width: 6.8rem;
+  margin: 0 18px 0 auto;
+  color: white;
+  border: 0;
+  padding: 10px 20px 10px 6px;
+  background: transparent
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1L6 6L11 1' stroke='white' fill='none'/%3E%3C/svg%3E")
+    no-repeat right 6px center;
+  cursor: pointer;
+  font-weight: 600;
+}
+#language option {
+  background: white;
+  color: #102840;
+}
+header nav {
+  margin-left: auto;
+  gap: clamp(20px, 3vw, 55px);
+}
+header .quote {
+  margin-left: 0;
+}
+html:lang(en),
+html:lang(zh) {
+  word-break: normal;
+}
+:lang(zh-CN) h1 {
+  letter-spacing: 0;
+}
+#intro {
+  max-width: 36em;
+}
+#offices strong {
+  line-height: 1.5;
+}
+@media (max-width: 1100px) {
+  header nav {
+    gap: 0;
+  }
+  #intro {
+    max-width: 65%;
+  }
+}
+@media (max-width: 650px) {
+  header img {
+    width: 82px;
+  }
+  #language {
+    width: 5.8rem;
+    margin-right: 6px;
+    font-size: 0.9rem;
+  }
+  header .quote {
+    padding: 9px 10px;
+    margin-right: 10px;
+    font-size: 0.85rem;
+  }
+  header .quote svg {
+    display: none;
+  }
+  #intro {
+    max-width: 100%;
+  }
+  html:lang(en) h1 {
+    font-size: clamp(1.9rem, 10vw, 3.35rem);
+  }
+  #slides button {
+    text-align: center;
+  }
+  #offices > div {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #offices a {
+    grid-column: 1/-1;
+  }
+  form button.btn {
+    font-size: 0.94rem;
+    padding: 14px;
+  }
+  #copy {
+    margin: 10px 4px;
+  }
+}
+@media (max-width: 360px) {
+  header img {
+    width: 66px;
+  }
+  #language {
+    width: 5.35rem;
+    font-size: 0.82rem;
+  }
+  header .quote {
+    padding: 8px 7px;
+    font-size: 0.78rem;
   }
 }

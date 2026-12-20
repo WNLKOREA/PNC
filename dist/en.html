@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PNC | China–Korea Express and International Freight</title>
+    <meta
+      name="description"
+      content="Compare EX3 and EX4 routes from China to Incheon and contact PNC offices in China and Vietnam for freight quotes."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer="" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a href="#home"><img src="logo.png" width="132" alt="PNC home" /></a>
+        <nav id="nav">
+          <a href="#about">About PNC</a><a href="#services">Services</a
+          ><a href="#express">Express</a><a href="#network">Our offices</a>
+        </nav>
+        <select id="language" aria-label="Language">
+          <option value="ko" lang="ko">한국어</option>
+          <option value="en" lang="en">English</option>
+          <option value="zh" lang="zh-CN">简体中文</option>
+        </select>
+        <button class="quote" data-quote="">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+            <path d="m3 6 9 7 9-7"></path></svg
+          >Get a quote
+        </button>
+        <button
+          id="menu"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="home">
+        <div class="scene"><div id="photo"></div></div>
+        <div class="wrap hero">
+          <div aria-live="polite">
+            <div class="eyebrow">PNC GLOBAL LOGISTICS</div>
+            <h1>China to Incheon<br />in 3 or 4 days</h1>
+            <p id="intro">
+              PNC handles pickup in China, loading in Weihai and arrival in
+              Incheon.
+            </p>
+            <a class="btn" id="more" href="#express">Compare routes</a>
+          </div>
+          <div id="slides">
+            <button aria-pressed="true">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M3 26q3 4 7 0 6 4 12 0 4 4 7 0M7 23 4 16l12-4 12 4-3 7M8 14V7h16v7M13 7V3h6v4m-3 5v10"
+                ></path></svg
+              >China–Korea express
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M13 13 3 18v3l11-2 1 7-4 2v2l5-1 5 1v-2l-4-2 1-7 11 2v-3l-10-5C19 9 19 2 16 2S13 9 13 13Z"
+                ></path></svg
+              >Sea &amp; air freight
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M6 23H2V7h18v16h-8m8-11h6l4 6v5h-2m-6 0h-2m1-5h9"
+                ></path>
+                <circle cx="9" cy="23" r="3"></circle>
+                <circle cx="25" cy="23" r="3"></circle></svg
+              >Cross-border trucking
+            </button>
+          </div>
+        </div>
+      </div>
+      <section id="express" class="wrap">
+        <small>EXPRESS</small>
+        <h2>Compare routes to Incheon</h2>
+        <p>
+          Choose how your goods reach Weihai based on the pickup location and
+          schedule. Both routes continue by ferry to Incheon.
+        </p>
+        <div class="routes">
+          <article>
+            <b>EX3</b>
+            <h3>3-day express</h3>
+            <p>
+              Freight travels to Weihai by truck from Shanghai or Yiwu and by
+              air from Guangzhou, Shenzhen or Dongguan.
+            </p>
+            <button data-quote="EX3">Request an EX3 quote</button>
+          </article>
+          <article>
+            <b>EX4</b>
+            <h3>4-day express</h3>
+            <p>
+              We pick up cargo in Guangzhou, Shenzhen or Dongguan and transport
+              it to Weihai by truck.
+            </p>
+            <button data-quote="EX4">Request an EX4 quote</button>
+          </article>
+        </div>
+        <p class="note">
+          Transit times may vary with pickup cutoffs, sailing schedules and
+          customs clearance.
+        </p>
+      </section>
+      <div class="pale">
+        <section class="wrap split" id="services">
+          <img
+            id="freight"
+            loading="lazy"
+            src="3_3.webp"
+            alt="Cargo ship at sea"
+          />
+          <div>
+            <small>SERVICES</small>
+            <h2>Logistics services</h2>
+            <details open="" name="service">
+              <summary>Sea &amp; air freight</summary>
+              <p>
+                We combine sea and air routes to suit your origin, destination,
+                deadline and budget.
+              </p>
+            </details>
+            <details name="service" id="truck">
+              <summary>Inland &amp; cross-border trucking</summary>
+              <p>
+                We arrange factory pickup, trucking to the port and cross-border
+                road transport.
+              </p>
+            </details>
+            <details name="service">
+              <summary>Warehousing &amp; customs</summary>
+              <p>
+                Our local teams store and pack goods, prepare shipping documents
+                and help with import and export clearance.
+              </p>
+            </details>
+            <details name="service">
+              <summary>E-commerce logistics</summary>
+              <p>
+                We coordinate pickup, packing and international express delivery
+                for online sellers.
+              </p>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section class="wrap split" id="about">
+        <div>
+          <small>ABOUT PNC</small>
+          <h2>Connecting Asia<br />since 2001</h2>
+          <p>
+            PNC began in Guangzhou and Hong Kong in 2001, then expanded to
+            Shenzhen and Shanghai. In 2020, we set up a company in Hanoi,
+            Vietnam.
+          </p>
+          <p>
+            Our local teams manage shipments and help businesses find suppliers
+            and connect with buyers.
+          </p>
+        </div>
+        <img src="2_1.webp" loading="lazy" alt="Container terminal at night" />
+      </section>
+      <section class="wrap" id="network">
+        <small>NETWORK</small>
+        <h2>Contact a local office</h2>
+        <div id="offices"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <img src="logo.png" width="100" alt="PNC" /><span
+          >© PNC. All rights reserved.</span
+        ><a href="#home">Back to top</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <h2 id="title">Quote request</h2>
+      <form>
+        <label>Local office<select id="office"></select></label>
+        <div id="address"></div>
+        <label
+          >Shipping route<input
+            required=""
+            maxlength="90"
+            id="route"
+            placeholder="e.g. Guangzhou to Incheon"
+        /></label>
+        <label
+          >Cargo and special requests<textarea
+            required=""
+            rows="4"
+            maxlength="450"
+            id="cargo"
+            placeholder="Include the goods, quantity, weight, volume and preferred pickup date."
+          ></textarea>
+        </label>
+        <p class="note">
+          Review and send the draft in your email app. If it does not open, copy
+          the details and email them to the address above.
+        </p>
+        <button class="btn">Compose email</button>
+        <button type="button" id="copy">Copy details</button
+        ><output aria-live="polite"></output>
+      </form>
+    </dialog>
+  </body>
+</html>

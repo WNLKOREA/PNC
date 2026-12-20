@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PNC | 中韩快运与国际物流</title>
+    <meta
+      name="description"
+      content="比较中国至仁川的 EX3 和 EX4 快运路线，联系 PNC 中国及越南分支机构获取物流报价。"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer="" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a href="#home"><img src="logo.png" width="132" alt="PNC 首页" /></a>
+        <nav id="nav">
+          <a href="#about">关于我们</a><a href="#services">物流服务</a
+          ><a href="#express">三日达与四日达</a><a href="#network">全球网点</a>
+        </nav>
+        <select id="language" aria-label="语言">
+          <option value="ko" lang="ko">한국어</option>
+          <option value="en" lang="en">English</option>
+          <option value="zh" lang="zh-CN">简体中文</option>
+        </select>
+        <button class="quote" data-quote="">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+            <path d="m3 6 9 7 9-7"></path></svg
+          >询价
+        </button>
+        <button
+          id="menu"
+          aria-label="菜单"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="home">
+        <div class="scene"><div id="photo"></div></div>
+        <div class="wrap hero">
+          <div aria-live="polite">
+            <div class="eyebrow">PNC GLOBAL LOGISTICS</div>
+            <h1>中国至仁川<br />三日达或四日达</h1>
+            <p id="intro">从中国境内提货、威海装船到抵达仁川，PNC 全程跟进。</p>
+            <a class="btn" id="more" href="#express">比较快运路线</a>
+          </div>
+          <div id="slides">
+            <button aria-pressed="true">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M3 26q3 4 7 0 6 4 12 0 4 4 7 0M7 23 4 16l12-4 12 4-3 7M8 14V7h16v7M13 7V3h6v4m-3 5v10"
+                ></path></svg
+              >中韩快运
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M13 13 3 18v3l11-2 1 7-4 2v2l5-1 5 1v-2l-4-2 1-7 11 2v-3l-10-5C19 9 19 2 16 2S13 9 13 13Z"
+                ></path></svg
+              >海空联运
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M6 23H2V7h18v16h-8m8-11h6l4 6v5h-2m-6 0h-2m1-5h9"
+                ></path>
+                <circle cx="9" cy="23" r="3"></circle>
+                <circle cx="25" cy="23" r="3"></circle></svg
+              >内陆及跨境运输
+            </button>
+          </div>
+        </div>
+      </div>
+      <section id="express" class="wrap">
+        <small>EXPRESS</small>
+        <h2>仁川快运路线对比</h2>
+        <p>
+          根据提货地点和时间安排选择前往威海的运输方式。两条路线均从威海乘渡轮运往仁川。
+        </p>
+        <div class="routes">
+          <article>
+            <b>EX3</b>
+            <h3>三日达</h3>
+            <p>
+              上海、义乌的货物通过卡车运至威海，广州、深圳、东莞的货物空运至威海。
+            </p>
+            <button data-quote="EX3">咨询 EX3 报价</button>
+          </article>
+          <article>
+            <b>EX4</b>
+            <h3>四日达</h3>
+            <p>在广州、深圳或东莞提货后，通过卡车运至威海。</p>
+            <button data-quote="EX4">咨询 EX4 报价</button>
+          </article>
+        </div>
+        <p class="note">实际运输时效受提货截止时间、船期及清关进度影响。</p>
+      </section>
+      <div class="pale">
+        <section class="wrap split" id="services">
+          <img id="freight" loading="lazy" src="3_3.webp" alt="海上货轮" />
+          <div>
+            <small>SERVICES</small>
+            <h2>物流服务</h2>
+            <details open="" name="service">
+              <summary>海空联运</summary>
+              <p>根据起运地、目的地、时效和预算，组合海运与空运方案。</p>
+            </details>
+            <details name="service" id="truck">
+              <summary>内陆及跨境运输</summary>
+              <p>安排从工厂到港口的卡车运输，并衔接跨境陆运。</p>
+            </details>
+            <details name="service">
+              <summary>仓储与清关</summary>
+              <p>提供本地仓储、包装、装运单证制作及进出口清关支持。</p>
+            </details>
+            <details name="service">
+              <summary>电商物流</summary>
+              <p>为跨境电商卖家安排提货、包装和国际快运。</p>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section class="wrap split" id="about">
+        <div>
+          <small>ABOUT PNC</small>
+          <h2>自 2001 年起<br />连接亚洲物流网络</h2>
+          <p>
+            PNC 于 2001 年在广州和香港起步，随后在深圳和上海设立网点。2020
+            年，PNC 在越南河内成立了公司。
+          </p>
+          <p>当地团队负责货物运输，同时协助企业寻找供应商、对接买家。</p>
+        </div>
+        <img src="2_1.webp" loading="lazy" alt="夜间作业的集装箱码头" />
+      </section>
+      <section class="wrap" id="network">
+        <small>NETWORK</small>
+        <h2>联系当地网点</h2>
+        <div id="offices"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <img src="logo.png" width="100" alt="PNC" /><span
+          >© PNC. All rights reserved.</span
+        ><a href="#home">返回顶部</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="关闭">×</button>
+      <h2 id="title">询价</h2>
+      <form>
+        <label>联系网点<select id="office"></select></label>
+        <div id="address"></div>
+        <label
+          >运输路线<input
+            required=""
+            maxlength="90"
+            id="route"
+            placeholder="例如：广州至仁川"
+        /></label>
+        <label
+          >货物信息及其他要求<textarea
+            required=""
+            rows="4"
+            maxlength="450"
+            id="cargo"
+            placeholder="请填写货物名称、数量、重量、体积及期望提货日期。"
+          ></textarea>
+        </label>
+        <p class="note">
+          请在邮件应用中核对并发送邮件。若无法打开，请复制内容并发送至上方邮箱。
+        </p>
+        <button class="btn">撰写邮件</button>
+        <button type="button" id="copy">复制内容</button
+        ><output aria-live="polite"></output>
+      </form>
+    </dialog>
+  </body>
+</html>
