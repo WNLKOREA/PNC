@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PNC | 중국·베트남 국제물류와 인천행 3·4일 특송</title>
+    <meta
+      name="description"
+      content="PNC 중국발 인천행 EX3·EX4 특송 노선을 비교하고 해상·항공 운송, 내륙 운송, 통관과 창고 견적을 현지 지점에 문의하세요."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a href="#home"><img src="logo.png" width="132" alt="PNC 홈" /></a>
+        <nav id="nav">
+          <a href="#about">회사소개</a><a href="#services">물류 서비스</a
+          ><a href="#express">3·4일 특송</a
+          ><a href="#network">글로벌 네트워크</a>
+        </nav>
+        <button class="quote" data-quote>
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="m3 6 9 7 9-7" /></svg
+          >견적 문의
+        </button>
+        <button
+          id="menu"
+          aria-label="메뉴"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="home">
+        <div class="scene"><div id="photo"></div></div>
+        <div class="wrap hero">
+          <div aria-live="polite">
+            <div class="eyebrow">PNC GLOBAL LOGISTICS</div>
+            <h1>중국에서 인천까지,<br />3·4일 특송</h1>
+            <p id="intro">
+              현지 픽업부터 웨이하이 선적, 인천 도착까지 PNC가 함께합니다.
+            </p>
+            <a class="btn" id="more" href="#express">특송 노선 비교</a>
+          </div>
+          <div id="slides">
+            <button aria-pressed="true">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M3 26q3 4 7 0 6 4 12 0 4 4 7 0M7 23 4 16l12-4 12 4-3 7M8 14V7h16v7M13 7V3h6v4m-3 5v10"
+                /></svg
+              >한중 특송
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path
+                  d="M13 13 3 18v3l11-2 1 7-4 2v2l5-1 5 1v-2l-4-2 1-7 11 2v-3l-10-5C19 9 19 2 16 2S13 9 13 13Z"
+                /></svg
+              >해상·항공 운송
+            </button>
+            <button aria-pressed="false">
+              <svg viewBox="0 0 32 32">
+                <path d="M6 23H2V7h18v16h-8m8-11h6l4 6v5h-2m-6 0h-2m1-5h9" />
+                <circle cx="9" cy="23" r="3" />
+                <circle cx="25" cy="23" r="3" /></svg
+              >내륙·국경 운송
+            </button>
+          </div>
+        </div>
+      </div>
+      <section id="express" class="wrap">
+        <small>EXPRESS</small>
+        <h2>인천행 특송 노선 비교</h2>
+        <p>
+          출발지와 일정에 맞춰 웨이하이까지의 운송 수단을 선택하세요.
+          웨이하이에서 인천까지는 페리로 운송합니다.
+        </p>
+        <div class="routes">
+          <article>
+            <b>EX3</b>
+            <h3>3일 특송</h3>
+            <p>
+              상하이·이우 출발은 트럭으로, 광저우·선전·둥관 출발은 항공편으로
+              웨이하이에 도착합니다.
+            </p>
+            <button data-quote="EX3">3일 특송 견적 문의</button>
+          </article>
+          <article>
+            <b>EX4</b>
+            <h3>4일 특송</h3>
+            <p>
+              광저우·선전·둥관에서 화물을 픽업한 뒤 트럭으로 웨이하이까지
+              운송합니다.
+            </p>
+            <button data-quote="EX4">4일 특송 견적 문의</button>
+          </article>
+        </div>
+        <p class="note">
+          실제 소요 기간은 픽업 마감 시간, 운항 일정과 통관 상황에 따라 달라질
+          수 있습니다.
+        </p>
+      </section>
+      <div class="pale">
+        <section class="wrap split" id="services">
+          <img
+            id="freight"
+            loading="lazy"
+            src="3_3.webp"
+            alt="해상 운송 선박"
+          />
+          <div>
+            <small>SERVICES</small>
+            <h2>물류 서비스</h2>
+            <details open name="service">
+              <summary>해상·항공 운송</summary>
+              <p>
+                출발지와 도착지, 납기와 예산에 맞춰 해상 운송과 항공 운송을
+                조합합니다.
+              </p>
+            </details>
+            <details name="service" id="truck">
+              <summary>내륙·국경 운송</summary>
+              <p>
+                공장에서 항구까지 트럭으로 운반하고 국경을 넘는 육상 운송을
+                연결합니다.
+              </p>
+            </details>
+            <details name="service">
+              <summary>창고·통관</summary>
+              <p>
+                현지 창고에서 화물을 보관하고 포장, 선적 서류 작성과 수출입
+                통관을 지원합니다.
+              </p>
+            </details>
+            <details name="service">
+              <summary>이커머스 물류</summary>
+              <p>
+                해외 온라인 판매를 위한 상품 픽업과 포장, 국제 특송을
+                연결합니다.
+              </p>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section class="wrap split" id="about">
+        <div>
+          <small>ABOUT PNC</small>
+          <h2>2001년부터 이어온<br />아시아 물류 네트워크</h2>
+          <p>
+            PNC는 2001년 광저우와 홍콩에서 출발해 선전과 상하이로 거점을
+            넓혔습니다. 2020년에는 베트남 하노이에 법인을 설립했습니다.
+          </p>
+          <p>
+            현지 지점이 운송을 맡고, 새로운 거래처를 찾는 기업에는 공급처 발굴과
+            바이어 연결도 지원합니다.
+          </p>
+        </div>
+        <img
+          src="2_1.webp"
+          loading="lazy"
+          alt="밤에도 작업 중인 컨테이너 항만"
+        />
+      </section>
+      <section class="wrap" id="network">
+        <small>NETWORK</small>
+        <h2>현지 지점에 문의하세요</h2>
+        <div id="offices"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <img src="logo.png" width="100" alt="PNC" /><span
+          >© PNC. All rights reserved.</span
+        ><a href="#home">맨 위로</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="닫기">×</button>
+      <h2 id="title">견적 문의</h2>
+      <form>
+        <label>담당 지점<select id="office"></select></label>
+        <div id="address"></div>
+        <label
+          >운송 구간<input
+            required
+            maxlength="90"
+            id="route"
+            placeholder="예) 광저우에서 인천까지"
+        /></label>
+        <label
+          >화물 및 요청사항<textarea
+            required
+            rows="4"
+            maxlength="450"
+            id="cargo"
+            placeholder="품목, 수량, 중량, 부피와 희망 픽업일을 적어주세요."
+          ></textarea>
+        </label>
+        <p class="note">
+          메일 앱에서 내용을 확인하고 직접 보내주세요. 앱이 열리지 않으면 내용을
+          복사해 위 주소로 보내세요.
+        </p>
+        <button class="btn">메일 작성</button>
+        <button type="button" id="copy">내용 복사</button
+        ><output aria-live="polite"></output>
+      </form>
+    </dialog>
+  </body>
+</html>
